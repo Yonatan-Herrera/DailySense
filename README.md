@@ -2,7 +2,7 @@ DailySense (K9)
 
 **A wearable preventive health tracker for dogs.** DailySense K9 learns each dog's normal heart rate, temperature, activity, sleep, and behavior, then flags lasting changes so owners can notice early signs of illness before symptoms are obvious.
 
-> **Status:** Completed semester project, Jan – May 2026 · [TODO: course or club name], UC Berkeley
+> **Status:** Completed semester project, Jan – May 2026 · Open Project, UC Berkeley
 > **Team:** 15 people across hardware, software, and design
 
 <!-- TODO: add a photo of the collar prototype and 1–2 app screenshots here -->
@@ -74,9 +74,9 @@ The system doesn't diagnose illness. It looks for meaningful changes from what's
 ## Team
 
 **Ashley Iattoni** — Co-Project Manager: product strategy, feature prioritization, design direction, and development milestones
-[TODO: co-PM and team members, with links if they want to be listed]
+Yonatan Herrera, Miles Petrick, Clara Ng, Matthew Deng, Natalie Mai Phan, Navya Lella, Sora Sawa, Erick Hernandez Hidalgo, Josh Saldaña, Brian Abanise, Janice May Lin, Tyler Pak, Iris Wang, Kayla Choi, Rohan Kumar
 
 ## What's next
 
-[TODO: keep only real plans or ideas] Calibrating for breed and size, supporting senior dogs, monitoring post-surgery recovery, and multi-dog households.
+Calibrating for breed and size, supporting senior dogs, monitoring post-surgery recovery, and multi-dog households.
 
