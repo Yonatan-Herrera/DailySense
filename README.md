@@ -5,8 +5,6 @@ DailySense (K9)
 > **Status:** MVP complete. Built as a semester project (Jan – May 2026). Not in active development.
 > **Team:** 15 people across hardware, software, and design
 
-<!-- TODO: add a photo of the collar prototype and 1–2 app screenshots here -->
-
 ---
 
 ## The problem
@@ -28,8 +26,6 @@ A lightweight collar module with prototype-friendly sensors:
 | Temperature sensor | Skin and ambient temperature, for fever and heat-stress signals |
 
 Built on Arduino, with Bluetooth Low Energy to connect to the owner's phone.
-
-<!-- TODO: remove any sensor above that wasn't actually built. If the microphone was built, add it here. -->
 
 ### 2. Detection: deviation from the dog's baseline
 
