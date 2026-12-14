@@ -59,7 +59,32 @@ A pilot with UC Berkeley Paws for Mental Health was planned as the next step.
 
 ## Running the project
 
-<!-- TODO: add setup steps, or delete this section if the repo is for reference only -->
+## Running the project
+
+### Mobile app
+
+Requires [Node.js](https://nodejs.org/) and the [Expo Go](https://expo.dev/go) app on your phone (or an iOS/Android simulator).
+
+```bash
+cd frontend
+npm install
+npx expo start
+```
+
+Scan the QR code with Expo Go to open the app, or press `i` (iOS simulator), `a` (Android emulator), or `w` (web browser).
+
+### Risk-prediction models
+
+Requires Python 3.14 and [pipenv](https://pipenv.pypa.io/).
+
+```bash
+cd backend
+pipenv install
+pipenv install scikit-learn notebook
+pipenv run jupyter notebook
+```
+
+The model notebooks are in `backend/data/`. Note that `Final Dog Risk Prediction Models.py` is a Jupyter notebook saved with a `.py` extension, so rename it to `.ipynb` to open it in Jupyter.
 
 ## Team
 
