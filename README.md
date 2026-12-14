@@ -53,12 +53,9 @@ A pilot with UC Berkeley Paws for Mental Health was planned as the next step.
 
 ## Repository structure
 
-<!-- TODO: update to match the actual folders -->
-```
-/firmware   – collar code ([TODO: language/framework])
-/app        – owner-facing app ([TODO: framework])
-/analysis   – baseline and anomaly detection
-```
+/frontend   – owner-facing mobile app (React Native with Expo, TypeScript)
+/backend    – health data analysis and risk-prediction models (Python: pandas, scikit-learn)
+/firmware   – collar hardware schematics (KiCad)
 
 ## Running the project
 
